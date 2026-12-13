@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abduljalilahmad.github.io/AbdulChat-Website/sitemap.xml
